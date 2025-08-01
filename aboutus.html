@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us - Tech Start</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      .navbar {
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      body {
+        position: relative;
+        margin: 0;
+        padding: 0;
+        color: #141f2c;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("./4.png");
+        background-size: cover;
+        background-position: center;
+        opacity: 0.4;
+        z-index: -1;
+      }
+
+      #all {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: rgba(0, 0, 0, 0.2);
+        border-radius: 10px;
+        /* box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); */
+      }
+
+      #all h2 {
+        color: #36494e;
+        /* color:#141f2c; */
+        font-weight: 600;
+        margin-top: 30px;
+        border-bottom: 2px solid #36494e;
+        padding-bottom: 10px;
+        text-align: center;
+      }
+      #all h4 {
+        text-align: center;
+      }
+
+      #all p {
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 20px;
+      }
+
+      @media (max-width: 768px) {
+        #all {
+          padding: 20px;
+          margin: 20px;
+        }
+      }
+      .card-footer {
+        background-color: #f8f9fa;
+        color: #000;
+      }
+
+      .footer-card {
+        background-color: #000;
+        color: #fff;
+        margin-top: 40px;
+        border-radius: 0;
+      }
+
+      .btn-outline-light:hover {
+        background-color: #f8f9fa;
+        color: #000;
+      }
+
+      .scroll-top {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark sticky-top"
+      style="background-color: #141f2c"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="./index.html">Tech Start</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./contactus.html">Contact Us</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./aboutus.html">About Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div id="all">
+      <h2>About Us</h2>
+      <p>
+        At <strong>Tech Start</strong>, we are passionate about technology and
+        driven by innovation. Founded with a vision to make cutting-edge
+        technology accessible to everyone, we specialize in offering a wide
+        range of tech products — from the latest smartphones and laptops to
+        essential accessories and smart home devices.
+      </p>
+      <p>
+        Our commitment goes beyond just selling gadgets. We aim to provide a
+        seamless shopping experience backed by reliable support, fast delivery,
+        and quality assurance. Whether you're a tech enthusiast, a professional,
+        or a casual user, Tech Start is your one-stop destination for all things
+        tech.
+      </p>
+
+      <h2>Why Choose Us?</h2>
+
+      <h4>Top-Quality Products</h4>
+      <p>
+        We only source products from trusted manufacturers and leading brands to
+        ensure quality, durability, and performance.
+      </p>
+
+      <h4>Affordable Prices</h4>
+      <p>
+        Enjoy competitive pricing and regular discounts, so you never have to
+        overpay for the tech you love.
+      </p>
+
+      <h4>Expert Guidance</h4>
+      <p>
+        Not sure what to buy? Our knowledgeable support team is always ready to
+        help you choose the right product for your needs.
+      </p>
+
+      <h4>Fast & Secure Delivery</h4>
+      <p>
+        Get your orders delivered quickly and safely, right to your doorstep.
+      </p>
+
+      <h4>Customer-Centric Approach</h4>
+      <p>
+        Your satisfaction is our priority. We offer easy returns, responsive
+        support, and a smooth shopping experience from start to finish.
+      </p>
+    </div>
+
+    <div
+      class="card text-center footer-card mt-4"
+      style="background-color: #141f2c"
+    >
+      <div class="card-header">Tech Start</div>
+      <div class="card-body">
+        <h5 class="card-title">Join Our Tech Community</h5>
+        <p class="card-text">Follow us on Instagram & Snapchat for more.</p>
+        <a href="#top" class="btn btn-outline-light scroll-top">Go to top</a>
+      </div>
+      <div class="card-footer">
+        © 2024-2025, TechStart.com, Inc. or its affiliate.
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

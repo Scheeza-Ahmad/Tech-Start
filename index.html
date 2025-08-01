@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tech Start</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: #1f2d3d;
+        color: #fff;
+      }
+
+      .navbar {
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .carousel-inner {
+        height: 80vh;
+      }
+
+      .carousel-item img {
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+
+      #heading {
+        text-align: center;
+        margin: 40px 0 20px;
+        font-size: 2.2rem;
+        font-weight: bold;
+        color: #f8f9fa;
+        text-decoration: underline;
+      }
+
+      .card {
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card-footer {
+        background-color: #f8f9fa;
+        color: #000;
+      }
+
+      .footer-card {
+        background-color: #000;
+        color: #fff;
+        margin-top: 40px;
+        border-radius: 0;
+      }
+
+      .btn-outline-light:hover {
+        background-color: #f8f9fa;
+        color: #000;
+      }
+
+      .scroll-top {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body id="top">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark sticky-top"
+      style="background-color: #141f2c"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="./index.html">Tech Start</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./contactus.html">Contact Us</a>
+            </li>
+            <li class="nav-item me-4">
+              <a class="nav-link active" href="./aboutus.html">About Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      id="carouselExampleInterval"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="10000">
+          <img src="./1.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="./2.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="./3.png" class="d-block w-100" alt="..." />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleInterval"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleInterval"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <h1 id="heading">Shop our Best Products</h1>
+
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <img src="./macbook.png" class="card-img-top" alt="MacBook Air" />
+            <div class="card-body">
+              <h5 class="card-title">MacBook Air (2018)</h5>
+              <p class="card-text">
+                13" Retina, i5, 8GB RAM, 256GB SSD (Renewed)
+              </p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $275</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="./mouse.png" class="card-img-top" alt="Wireless Mouse" />
+            <div class="card-body">
+              <h5 class="card-title">Wireless Mouse</h5>
+              <p class="card-text">
+                Silent, Rechargeable, Bluetooth 5.2, Silver
+              </p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $12.99</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="./keyboard.png" class="card-img-top" alt="Keyboard" />
+            <div class="card-body">
+              <h5 class="card-title">USB Wired Keyboard</h5>
+              <p class="card-text">
+                Backlit Full-Size, White LED, Compatible with PC
+              </p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $23.99</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="./speaker.png" class="card-img-top" alt="Speakers" />
+            <div class="card-body">
+              <h5 class="card-title">Stereo 2.0 Speakers</h5>
+              <p class="card-text">Amazon Basics USB-powered with Aux, Black</p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $15.61</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="./tablet.png" class="card-img-top" alt="Tablet" />
+            <div class="card-body">
+              <h5 class="card-title">Galaxy Tab A9+ (2024)</h5>
+              <p class="card-text">
+                11", 64GB, Quad Speakers, Multi Window Display
+              </p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $129</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="./moniter.png" class="card-img-top" alt="Monitor" />
+            <div class="card-body">
+              <h5 class="card-title">Samsung 27" Curved Monitor</h5>
+              <p class="card-text">FHD, 100Hz, Eye Comfort, Game Mode, 2024</p>
+            </div>
+            <div class="card-footer">
+              <small>Price: $179</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="card text-center footer-card mt-4"
+      style="background-color: #141f2c"
+    >
+      <div class="card-header">Tech Start</div>
+      <div class="card-body">
+        <h5 class="card-title">Join Our Tech Community</h5>
+        <p class="card-text">Follow us on Instagram & Snapchat for more.</p>
+        <a href="#top" class="btn btn-outline-light scroll-top">Go to top</a>
+      </div>
+      <div class="card-footer">
+        © 2024-2025, TechStart.com, Inc. or its affiliate.
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
